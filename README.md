@@ -1,4 +1,4 @@
-<p align="center"><a href="https://tikiapi.com/models/nano-banana-3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp"><img src="assets/banner-light.webp" alt="Nano Banana 3 API on TikiAPI: pictures up to 8k" width="100%"></picture></a></p>
+<p align="center"><a href="https://tikiapi.com/models/nano-banana-3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp"><img src="assets/banner-light.webp" alt="Nano Banana 3 API on TikiAPI: Pictures up to 8K" width="100%"></picture></a></p>
 
 <h1 align="center">Nano Banana 3 API</h1>
 
@@ -92,7 +92,7 @@ curl https://api.tikiapi.com/v1/generations \
 | `prompt` | string | Yes | What the picture shows. Up to 4,000 characters. |
 | `resolution` | string | No | 1K, 2K, 4K, 8K |
 | `aspect_ratio` | string | No | One of 1:1, 2:3, 3:2, 3:4, 4:3, 4:5, 5:4, 9:16, 16:9, 21:9, 1:4, 4:1, 1:8, 8:1. Without it the picture is square. |
-| `images` | string[] | No | Up to 14 reference images as public https links (PNG, JPEG or WebP, up to 16 MB). |
+| `images` | string[] | No | Up to 14 reference images as public https links (PNG, JPEG or WebP, up to 20 MB). |
 
 **Sizes:** 1K, 2K, 4K and 8K · **Aspect ratios:** 1:1, 2:3, 3:2, 3:4, 4:3, 4:5, 5:4, 9:16, 16:9, 21:9, 1:4, 4:1, 1:8, 8:1 · **Reference images:** Up to 14 · **Result files:** Kept for 30 days
 
@@ -149,7 +149,20 @@ Yes. Pass public https links to your images (PNG, JPEG or WebP, up to 20 MB) in 
 
 ## The same key works for
 
-<table><tr><td align="center" width="33%"><a href="https://github.com/tikiapi/seedance-2.6-api"><img src="assets/more/seedance-2-6.webp" alt="Seedance 2.6 API" width="250"><br><b>Seedance 2.6 API</b></a></td><td align="center" width="33%"><a href="https://github.com/tikiapi/wan-3.0-api"><img src="assets/more/wan-3-0.webp" alt="Wan 3.0 API" width="250"><br><b>Wan 3.0 API</b></a></td><td align="center" width="33%"><a href="https://github.com/tikiapi/kling-4.5-api"><img src="assets/more/kling-4-5.webp" alt="Kling 4.5 API" width="250"><br><b>Kling 4.5 API</b></a></td></tr></table>
+<p align="center">
+<a href="https://github.com/tikiapi/seedance-2.6-api"><img src="assets/more/seedance-2.6-api.webp" alt="Seedance 2.6 API" width="132"></a>
+<a href="https://github.com/tikiapi/wan-3.0-api"><img src="assets/more/wan-3.0-api.webp" alt="Wan 3.0 API" width="132"></a>
+<a href="https://github.com/tikiapi/kling-4.5-api"><img src="assets/more/kling-4.5-api.webp" alt="Kling 4.5 API" width="132"></a>
+<a href="https://github.com/tikiapi/gemini-omni-api"><img src="assets/more/gemini-omni-api.webp" alt="Gemini Omni 1.2 Flash API" width="132"></a>
+<a href="https://github.com/tikiapi/magi-2-api"><img src="assets/more/magi-2-api.webp" alt="MAGI-2 API" width="132"></a>
+<a href="https://github.com/tikiapi/happywan-api"><img src="assets/more/happywan-api.webp" alt="HappyWan API" width="132"></a>
+<a href="https://github.com/tikiapi/muse-api"><img src="assets/more/muse-api.webp" alt="Muse Video 2 and Muse Image 2 API" width="132"></a>
+<a href="https://github.com/tikiapi/gpt-image-api"><img src="assets/more/gpt-image-api.webp" alt="GPT Image 2.6 API" width="132"></a>
+<a href="https://github.com/tikiapi/seedream-api"><img src="assets/more/seedream-api.webp" alt="Seedream 5.5 and 5.0 API" width="132"></a>
+<a href="https://github.com/tikiapi/suno-api"><img src="assets/more/suno-api.webp" alt="Suno V6 API" width="132"></a>
+<a href="https://github.com/tikiapi/audio-api"><img src="assets/more/audio-api.webp" alt="Fish Audio, ElevenLabs and Whisper API" width="132"></a>
+<a href="https://github.com/tikiapi/llm-api"><img src="assets/more/llm-api.webp" alt="Claude, GPT, Gemini, Kimi, GLM and Grok API" width="132"></a>
+</p>
 
 [All models and prices](https://tikiapi.com/models) · [Docs](https://tikiapi.com/docs) · [Skills for AI agents](https://github.com/tikiapi/skills) · [Status](https://status.tikiapi.com) · [support@tikiapi.com](mailto:support@tikiapi.com)
 
